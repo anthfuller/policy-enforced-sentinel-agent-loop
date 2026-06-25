@@ -20,6 +20,18 @@ This repository documents the control pattern. It is not a one-click production 
 
 ---
 
+## Reader path
+
+For a quick review, read the repository in this order:
+
+1. Start with this `README.md` for the control pattern and validation model.
+2. Review [Architecture](docs/architecture.md) for the end-to-end design.
+3. Review [Security Design](docs/security-design.md) for enforcement boundaries and fail-closed behavior.
+4. Review [Threat Model](docs/threat-model.md) for key risks and mitigations.
+5. Review [Identity and RBAC Model](docs/identity-rbac-model.md) for managed identity and access assumptions.
+6. Review [Samples](samples/) for allow and deny request/response examples.
+7. Review [Workflows](workflows/) and [PEP Function](src/pep_function/function_app.py) for sanitized implementation artifacts.
+
 ## Architecture
 
 ### Demo implementation
@@ -390,6 +402,7 @@ samples/
   pep-request-allow.json
   pep-response-allow.json
   pep-request-deny-forbidden-kql.json
+  pep-response-deny.json
   audit-validation-query.kql
 
 tools/
